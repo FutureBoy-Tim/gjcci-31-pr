@@ -443,7 +443,7 @@ a.v-card:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
 .gt-tip{color:var(--ink-3)}
 .gt-count{color:var(--ink-3)}
 .gt-snack{background:#1B2233;border:1px solid rgba(255,130,0,.5)}
-#share,#members,#how,#contact,#privacy{scroll-margin-top:70px}
+#share,#members,#how,#contact,#privacy,#history,#hsGallery{scroll-margin-top:70px}
 
 /* ── 저장 안내 화면 ───────────────────── */
 .lb-inner{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:min(1100px,96vw)}
