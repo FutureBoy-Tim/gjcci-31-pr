@@ -52,3 +52,12 @@ python tools/add_realcard.py m02 --remove                                 # 내�
 - 이미지는 `assets/realcards/{id}/front.jpg`, `back.jpg`로 저장되고 `data/members.json`의 해당 회원에 `realCard`가 기록됩니다.
 - 방향만 바로잡고 JPG로 바꿉니다(긴 변 2000px 이하). 내용은 자르거나 고치지 않습니다.
 - 실행 후 commit·push 하면 상세 페이지에 "실제 명함" 영역이, 메인 흐름 카드에 "실제 명함" 표시가 나타납니다.
+
+## 31기 히스토리 · 수료식 사진 (2026.11.24)
+
+- `#history` 섹션: 수료식 요약 카드 + 사진 1,122장 갤러리(60장씩 '더 보기'), 라이트박스(좌우·키보드·스와이프), 사진별 내려받기.
+- `assets/history/t/{파일명}.jpg` — 갤러리 썸네일 480px (1,122장, 25MB)
+- `assets/history/f/{파일명}.jpg` — 크게 보기·개별 다운로드용 1024px (1,122장, 91MB)
+- `assets/js/history-data.js` — 사진 목록(`window.HISTORY_PHOTOS`)과 원본 ZIP 주소(`window.HISTORY_META`). 사진을 추가하면 이 파일과 이미지 폴더만 갱신하면 됩니다.
+- 원본 1,122장(3,000px, 4.0GB)은 사이트에 넣지 않고 네이버 MYBOX 공유 원본 ZIP 링크로 연결합니다(GitHub 파일 100MB·릴리즈 2GB 제한 초과).
+- 원본 사진 압축 해제본은 저장소에 커밋하지 않습니다(`raw/`는 .gitignore).
