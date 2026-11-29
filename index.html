@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://futureboy-tim.github.io/gjcci-31-pr/assets/og-image.png?v=3" />
 <meta property="og:site_name" content="광진구상공회 CEO 31기" />
-<link rel="stylesheet" href="assets/css/style.css?v=20261126f" />
+<link rel="stylesheet" href="assets/css/style.css?v=20261129a" />
 <link rel="preload" href="assets/fonts/Pretendard-31.woff2" as="font" type="font/woff2" crossorigin />
 </head>
 <body>
@@ -32,6 +32,7 @@
     </a>
     <nav class="topnav">
       <a href="#members">회원 보기</a>
+      <a href="#history">수료식 · 히스토리</a>
       <a href="#how">이용 안내</a>
       <a href="#toastLab">건배사</a>
       <a href="#contact">문의</a>
@@ -53,6 +54,7 @@
       </div>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#members">회원 명부 보기 →</a>
+        <a class="btn btn-line" href="#history">📸 수료식 사진 1,122장</a>
         <a class="btn btn-ghost" href="#share">📢 명부 공유하기</a>
       </div>
     </div>
@@ -115,6 +117,38 @@
     </div>
   </section>
 
+  <section class="section" id="history" style="padding-top:0">
+    <div class="container">
+      <div class="hs-hero">
+        <div class="hs-eyebrow"><i></i>31기 HISTORY · 2026.11.24 수료식</div>
+        <h2 class="hs-title">제31기 광진 CEO 연구과정 <em>수료식</em></h2>
+        <p class="hs-lead">2026년 11월 24일(화), 서울특별시 광진구상공회와 세종대학교가 함께한 제31기 광진 CEO 연구과정 수료식 현장입니다. 그날의 사진 1,122장을 모았습니다. 회원은 누구나 보고, 내려받아 가져가실 수 있습니다.</p>
+        <div class="hs-facts">
+          <div class="hs-fact"><b>1,122</b><span>장의 사진</span></div>
+          <div class="hs-fact"><b>4.0GB</b><span>원본 ZIP</span></div>
+          <div class="hs-fact"><b>2026.11.24 (화)</b><span>워커힐</span></div>
+        </div>
+        <div class="hs-actions">
+          <a class="btn btn-primary" id="hsZipTop" href="https://fs.mybox.naver.com/file/download.api?svcType=MYBOX-WEB&amp;resourceKey=NHNlYXNvbjIyNzR8MzQ3MjU5NzMyODUyMTg5NDc1NnxGfDA">원본 전체 내려받기 · 4.0GB</a>
+          <a class="btn btn-ghost" href="#hsGallery">사진 보기</a>
+        </div>
+      </div>
+
+      <div class="hs-gallery" id="hsGallery">
+        <div class="hs-bar">
+          <h2>수료식 사진</h2>
+          <div class="meta" id="hsCount">1,122장</div>
+        </div>
+        <div class="hs-grid" id="hsGrid"></div>
+        <div class="hs-more">
+          <button type="button" class="btn btn-primary" id="hsMore">사진 더 보기</button>
+          <button type="button" class="btn btn-line" id="hsAll">전체 1,122장 불러오기</button>
+        </div>
+        <p class="hs-note">사진을 누르면 크게 볼 수 있고, 오른쪽 위 ↓ 버튼(또는 크게 보기 화면의 ‘이 사진 내려받기’)으로 그 사진을 저장합니다. 웹용 사진은 1024px 크기이며, 3000px 원본 전체는 <a href="https://fs.mybox.naver.com/file/download.api?svcType=MYBOX-WEB&amp;resourceKey=NHNlYXNvbjIyNzR8MzQ3MjU5NzMyODUyMTg5NDc1NnxGfDA">원본 ZIP(4.0GB)</a>으로 받으실 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="share" style="padding-top:0">
     <div class="container">
       <div class="share-card">
@@ -173,6 +207,20 @@
   </section>
 </main>
 
+<div class="hs-lb" id="hsLb" role="dialog" aria-modal="true" aria-label="수료식 사진 크게 보기" aria-hidden="true">
+  <div class="lb-stage">
+    <button type="button" class="lb-x" id="lbClose" aria-label="닫기">✕</button>
+    <button type="button" class="lb-nav prev" id="lbPrev" aria-label="이전 사진">‹</button>
+    <img id="lbImg" alt="수료식 사진" />
+    <button type="button" class="lb-nav next" id="lbNext" aria-label="다음 사진">›</button>
+  </div>
+  <div class="lb-bar">
+    <span class="lb-idx" id="lbIdx">1 / 1,122</span>
+    <a class="btn btn-accent" id="lbDl" href="#" download>이 사진 내려받기</a>
+    <a class="btn btn-ghost" href="https://fs.mybox.naver.com/file/download.api?svcType=MYBOX-WEB&amp;resourceKey=NHNlYXNvbjIyNzR8MzQ3MjU5NzMyODUyMTg5NDc1NnxGfDA">원본 ZIP</a>
+  </div>
+</div>
+
 <section class="gt-section" id="toastLab">
   <div class="container">
     <div class="gt-card">
@@ -222,5 +270,7 @@
 <script src="assets/js/app.js?v=20261126f"></script>
 <script src="assets/js/toast-data.js?v=20261126f"></script>
 <script src="assets/js/toast.js?v=20261126f"></script>
+<script src="assets/js/history-data.js?v=20261129a"></script>
+<script src="assets/js/history.js?v=20261129a"></script>
 </body>
 </html>
