@@ -58,6 +58,6 @@ python tools/add_realcard.py m02 --remove                                 # 내�
 - `#history` 섹션: 수료식 요약 카드 + 사진 1,122장 갤러리(60장씩 '더 보기'), 라이트박스(좌우·키보드·스와이프), 사진별 내려받기.
 - `assets/history/t/{파일명}.jpg` — 갤러리 썸네일 480px (1,122장, 25MB)
 - `assets/history/f/{파일명}.jpg` — 크게 보기·개별 다운로드용 1024px (1,122장, 91MB)
-- `assets/js/history-data.js` — 사진 목록(`window.HISTORY_PHOTOS`)과 원본 ZIP 주소(`window.HISTORY_META`). 사진을 추가하면 이 파일과 이미지 폴더만 갱신하면 됩니다.
-- 원본 1,122장(3,000px, 4.0GB)은 사이트에 넣지 않고 네이버 MYBOX 공유 원본 ZIP 링크로 연결합니다(GitHub 파일 100MB·릴리즈 2GB 제한 초과).
+- `assets/js/history-data.js` — 사진 목록(`window.HISTORY_PHOTOS`)과 원본 링크(`window.HISTORY_META`). 사진을 추가하면 이 파일과 이미지 폴더만 갱신하면 됩니다.
+- 원본 1,122장(3,000px, 4.0GB)은 사이트에 넣지 않고 형진 님 구글 드라이브 원본 폴더(`내일이 작업 공유 > 08 광진구상공회_31기 > 31기 수료식 원본 사진 (2026.11.24 워커힐)`, `01/`·`02/`)로 연결합니다(GitHub 파일 100MB·릴리즈 2GB 제한 초과). 폴더는 '링크가 있는 모든 사용자 보기'로 공개되어 회원은 '모두 다운로드'로 받습니다.
 - 원본 사진 압축 해제본은 저장소에 커밋하지 않습니다(`raw/`는 .gitignore).
