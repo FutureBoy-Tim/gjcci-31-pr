@@ -21,6 +21,33 @@
 <meta property="og:site_name" content="광진구상공회 CEO 31기" />
 <link rel="stylesheet" href="assets/css/style.css?v=20261129b" />
 <link rel="preload" href="assets/fonts/Pretendard-31.woff2" as="font" type="font/woff2" crossorigin />
+<style>
+.ops-mobile{display:none}
+#operations-2027{scroll-margin-top:78px}
+.ops-panel{overflow:hidden;background:#fff;border:1px solid #e0e5ef;border-radius:24px;box-shadow:0 10px 35px #172b5810;color:#16254d}
+.ops-hero{padding:clamp(24px,5vw,52px);background:#14254f;color:#fff}
+.ops-tag{display:block;margin:0 0 8px;color:#ffc17c;font-size:.85rem;font-weight:750;letter-spacing:.08em}
+.ops-hero h2{margin:0 0 8px;font-size:clamp(1.72rem,4vw,2.7rem);line-height:1.2;letter-spacing:-.05em}
+.ops-hero p{margin:0;color:#e0e8fa}
+.ops-content{display:grid;gap:14px;padding:clamp(14px,4vw,34px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.ops-card{padding:clamp(18px,3vw,26px);border:1px solid #e3e7ef;border-radius:16px;min-width:0}
+.ops-card h3{margin:0 0 12px;font-size:1.22rem;letter-spacing:-.035em}
+.ops-card p,.ops-card li{margin:0;line-height:1.65}
+.ops-card ul{padding-left:1.28em;margin:0;display:grid;gap:6px}
+.ops-rates{display:grid;gap:6px;margin:0 0 14px}
+.ops-rates div{display:flex;justify-content:space-between;gap:12px}
+.ops-rates dd{margin:0;font-weight:760}
+.ops-note{font-size:.88rem;color:#4b5b74}
+.ops-board{background:#edf3ff;border-color:#d3def6}
+.ops-indicator{font-size:clamp(1.45rem,4vw,2rem);line-height:1.2;font-weight:800;letter-spacing:-.05em;margin:0 0 10px!important;overflow-wrap:anywhere}
+.ops-board progress{display:block;width:100%;height:14px;margin:0 0 10px;accent-color:#233e8b}
+.ops-board progress[hidden]{display:none}
+.ops-nav{background:#fff2e3;color:#81500d!important;white-space:nowrap}
+.ops-nav:focus-visible{outline:2px solid #132a66;outline-offset:2px}
+@media(max-width:960px){.topnav .ops-nav{display:none}.ops-mobile{display:inline-flex;align-items:center;min-height:42px;padding:5px 11px;border-radius:22px;font-size:.83rem;font-weight:750}.topbar-inner{gap:8px}.topbar .brand{min-width:0}.topbar .brand span:last-child{overflow-wrap:anywhere}}
+@media(max-width:680px){.ops-content{grid-template-columns:1fr}}
+@media(max-width:360px){.topbar .brand small{display:none}.topbar .brand{font-size:.86rem}.ops-mobile{padding:5px 8px;font-size:.76rem}}
+</style>
 </head>
 <body>
 
@@ -31,6 +58,7 @@
       <span>광진구상공회 CEO 31기<small>Gwangjin Chamber · CEO Class 31</small></span>
     </a>
     <nav class="topnav">
+      <a class="ops-nav" href="#operations-2027">2027 운영계획</a>
       <a href="#members">회원 보기</a>
       <a href="#history">수료식 · 히스토리</a>
       <a href="#how">이용 안내</a>
@@ -38,6 +66,7 @@
       <a href="#contact">문의</a>
       <a class="nav-share" href="#share">📢 외부에 공유</a>
     </nav>
+    <a class="ops-mobile ops-nav" href="#operations-2027">2027 운영계획</a>
   </div>
 </header>
 
@@ -75,6 +104,84 @@
 </section>
 
 <main>
+
+  <section class="section" id="operations-2027" aria-labelledby="ops-title">
+    <div class="container">
+      <div class="ops-panel">
+        <div class="ops-hero">
+          <span class="ops-tag">광진구상공회 CEO 31기 · 2027</span>
+          <h2 id="ops-title">2027 운영계획</h2>
+          <p>회비와 정기 모임, 골프동호회 및 외부행사 안내</p>
+        </div>
+        <div class="ops-content">
+          <article class="ops-card">
+            <h3>회비 및 납부 안내</h3>
+            <dl class="ops-rates">
+              <div><dt>일반회원</dt><dd>50만 원</dd></div>
+              <div><dt>임원</dt><dd>70만 원</dd></div>
+              <div><dt>회장</dt><dd>100만 원 이상</dd></div>
+            </dl>
+            <p><strong>납부기한:</strong> <time datetime="2026-12-31">2026년 12월 31일</time></p>
+            <p class="ops-note">입금계좌와 납부 문의는 31기 총무에게 확인해 주세요.</p>
+          </article>
+          <article class="ops-card ops-board" aria-labelledby="ops-board-title">
+            <h3 id="ops-board-title">회비 납부 현황</h3>
+            <p class="ops-indicator" id="ops-board-value">집계 대기 중</p>
+            <progress id="ops-board-progress" aria-label="회비 납부율" hidden></progress>
+            <p id="ops-board-date" class="ops-note">총무가 확인한 집계가 등록되면 납부 인원과 납부율을 표시합니다.</p>
+            <p class="ops-note">개인별 납부 여부와 입금 내역은 공개하지 않습니다.</p>
+          </article>
+          <article class="ops-card">
+            <h3>정기 모임</h3>
+            <ul>
+              <li><strong>일반회원:</strong> 매월 두 번째 화요일</li>
+              <li><strong>임원:</strong> 회장님 일정에 맞춰 확정한 뒤 모임 1주일 전 임원방에 공지</li>
+            </ul>
+          </article>
+          <article class="ops-card">
+            <h3>31기 골프동호회</h3>
+            <ul>
+              <li>31기 자체 동호회 출범 예정</li>
+              <li>회장·부회장·총무는 전체 회원 대상 추천 또는 지원 접수 후 다수결로 선출</li>
+              <li>1월 중 31기 창립출범식에서 발표 예정</li>
+              <li><strong>장소 제안:</strong> 회장님 1층 라움 연회식장</li>
+            </ul>
+          </article>
+          <article class="ops-card">
+            <h3>4월 행사 · 제안</h3>
+            <p>31기의 결속과 추진력을 높일 행사로 벚꽃축제, 포천 관광지 등을 검토합니다.</p>
+          </article>
+          <article class="ops-card">
+            <h3>9월 말 행사 · 제안</h3>
+            <p>단순 여행을 넘어 뜻깊게 교류할 자리로 래프팅, 별장, 가든파티, 문경 관광지 등을 검토합니다.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- 총무 확인 후 숫자와 기준일만 기록. 회원별 데이터나 계좌번호는 이 파일에 저장하지 않습니다. -->
+  <script type="application/json" id="ops-dues-data">{"eligible":null,"paid":null,"asOf":null}</script>
+  <script>
+  (() => {
+    let data;
+    try { data = JSON.parse(document.getElementById('ops-dues-data').textContent); } catch { return; }
+    if (!data || typeof data !== 'object') return;
+    const {eligible, paid, asOf} = data;
+    if (!Number.isSafeInteger(eligible) || !Number.isSafeInteger(paid) || eligible < 1 || paid < 0 || paid > eligible) return;
+    if (typeof asOf !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(asOf)) return;
+    const date = new Date(asOf + 'T00:00:00Z');
+    if (Number.isNaN(+date) || date.toISOString().slice(0,10) !== asOf) return;
+    const percent = Math.round(paid * 100 / eligible);
+    document.getElementById('ops-board-value').textContent =
+      '납부 ' + paid.toLocaleString('ko-KR') + '명 / 대상 ' + eligible.toLocaleString('ko-KR') + '명 (' + percent + '%)';
+    const progress = document.getElementById('ops-board-progress');
+    progress.max = eligible;
+    progress.value = paid;
+    progress.hidden = false;
+    document.getElementById('ops-board-date').textContent = asOf.replaceAll('-', '.') + ' 기준 · 총무 확인 집계';
+  })();
+  </script>
+
   <section class="section" id="members">
     <div class="container">
       <div class="section-h">
