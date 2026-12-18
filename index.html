@@ -47,6 +47,26 @@
 @media(max-width:960px){.topnav .ops-nav{display:none}.ops-mobile{display:inline-flex;align-items:center;min-height:42px;padding:5px 11px;border-radius:22px;font-size:.83rem;font-weight:750}.topbar-inner{gap:8px}.topbar .brand{min-width:0}.topbar .brand span:last-child{overflow-wrap:anywhere}}
 @media(max-width:680px){.ops-content{grid-template-columns:1fr}}
 @media(max-width:360px){.topbar .brand small{display:none}.topbar .brand{font-size:.86rem}.ops-mobile{padding:5px 8px;font-size:.76rem}}
+#schedule-2027{scroll-margin-top:90px}
+.ops-hero .ops-skip{display:inline-flex;align-items:center;min-height:42px;margin-top:18px;padding:6px 15px;border-radius:999px;background:#fff2e3;color:#57340d;font-weight:750}
+.ops-timeline{grid-column:1/-1;background:#f7f9fe}
+.ops-time-kicker{display:block;margin:0 0 6px;color:#495f98;font-size:.74rem;font-weight:800;letter-spacing:.12em}
+.ops-timeline h3{font-size:clamp(1.48rem,3vw,2rem);margin-bottom:8px}
+.ops-time-intro{color:#435372}
+.ops-year{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 12px}
+.ops-quarter{min-width:0;padding:clamp(12px,2.2vw,20px);background:#fff;border:1px solid #dce4f3;border-radius:14px}
+.ops-quarter h4{margin:0 0 14px;color:#182b57;font-size:1rem}
+.ops-quarter h4 span{display:inline-block;margin-right:5px;padding:3px 8px;background:#e8eeff;color:#243d7f;border-radius:7px;font-size:.79rem}
+.ops-quarter ol{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;margin:0 0 12px;list-style:none}
+.ops-quarter ol::before{content:"";position:absolute;top:5px;left:16.666%;right:16.666%;height:2px;background:#b6c5eb}
+.ops-quarter li{position:relative;display:flex;min-width:0;flex-direction:column;align-items:center;text-align:center;line-height:1.3;padding:0 3px}
+.ops-quarter li::before{content:"";width:12px;height:12px;box-sizing:border-box;margin:0 0 7px;border:2px solid #34549d;border-radius:50%;background:#fff}
+.ops-quarter li.ops-adjust::before{border-color:#924f08;background:#ffcf9a}
+.ops-quarter time{font-size:.85rem;color:#354868}
+.ops-quarter small{display:block;margin-top:4px;font-weight:700;font-size:.72rem;color:#65430f;word-break:keep-all}
+.ops-quarter p,.ops-time-foot{font-size:.86rem;color:#445476}
+.ops-time-foot a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:740px){.ops-year{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -112,8 +132,53 @@
           <span class="ops-tag">광진구상공회 CEO 31기 · 2027</span>
           <h2 id="ops-title">2027 운영계획</h2>
           <p>회비와 정기 모임, 골프동호회 및 외부행사 안내</p>
+          <a class="ops-skip" href="#schedule-2027">월별 일정 보기 ↓</a>
         </div>
         <div class="ops-content">
+          <article class="ops-card ops-timeline" id="schedule-2027" aria-labelledby="schedule-title">
+            <span class="ops-time-kicker">2027 · YEAR AT A GLANCE</span>
+            <h3 id="schedule-title">31기 월별 일정</h3>
+            <p class="ops-time-intro">정기모임은 매월 두 번째 화요일 기준입니다. 아래는 기준일이며, 확정 일정은 별도 공지합니다.</p>
+            <div class="ops-year">
+              <section class="ops-quarter" aria-labelledby="ops-q1">
+                <h4 id="ops-q1"><span>1분기</span> 창립과 첫 모임</h4>
+                <ol aria-label="1분기 정기모임 기준일">
+                  <li><b>1월</b><time datetime="2027-01-12">12일 화</time><small>창립출범식 예정</small></li>
+                  <li class="ops-adjust"><b>2월</b><time datetime="2027-02-09">9일 화</time><small>설 연휴로 조정 필요</small></li>
+                  <li><b>3월</b><time datetime="2027-03-09">9일 화</time></li>
+                </ol>
+                <p>1월 창립출범식 · 골프동호회 발표 예정. 장소는 라움 연회식장 검토. 분기 나들이 일정은 미정.</p>
+              </section>
+              <section class="ops-quarter" aria-labelledby="ops-q2">
+                <h4 id="ops-q2"><span>2분기</span> 봄 나들이</h4>
+                <ol aria-label="2분기 정기모임 기준일">
+                  <li><b>4월</b><time datetime="2027-04-13">13일 화</time><small>봄 외부행사 제안</small></li>
+                  <li><b>5월</b><time datetime="2027-05-11">11일 화</time></li>
+                  <li><b>6월</b><time datetime="2027-06-08">8일 화</time></li>
+                </ol>
+                <p>4월 외부행사 제안 · 벚꽃축제, 포천 관광지 후보.</p>
+              </section>
+              <section class="ops-quarter" aria-labelledby="ops-q3">
+                <h4 id="ops-q3"><span>3분기</span> 가을 교류</h4>
+                <ol aria-label="3분기 정기모임 기준일">
+                  <li><b>7월</b><time datetime="2027-07-13">13일 화</time></li>
+                  <li><b>8월</b><time datetime="2027-08-10">10일 화</time></li>
+                  <li class="ops-adjust"><b>9월</b><time datetime="2027-09-14">14일 화</time><small>추석과 겹쳐 조정 필요</small></li>
+                </ol>
+                <p>9월 말 외부행사 제안 · 래프팅, 가든파티, 문경 등 후보.</p>
+              </section>
+              <section class="ops-quarter" aria-labelledby="ops-q4">
+                <h4 id="ops-q4"><span>4분기</span> 한 해 마무리</h4>
+                <ol aria-label="4분기 정기모임 기준일">
+                  <li><b>10월</b><time datetime="2027-10-12">12일 화</time></li>
+                  <li><b>11월</b><time datetime="2027-11-09">9일 화</time></li>
+                  <li><b>12월</b><time datetime="2027-12-14">14일 화</time></li>
+                </ol>
+                <p>분기 나들이 일정과 장소 미정.</p>
+              </section>
+            </div>
+            <p class="ops-note ops-time-foot">임원 모임은 별도 공지합니다. 4월·9월 말 외부행사 날짜와 장소는 미확정입니다. 공휴일 참고: <a href="https://astro.kasi.re.kr/kor/life/post/calendarData?year=2027">한국천문연구원</a></p>
+          </article>
           <article class="ops-card">
             <h3>회비 및 납부 안내</h3>
             <dl class="ops-rates">
